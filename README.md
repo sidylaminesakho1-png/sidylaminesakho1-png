@@ -1,7 +1,7 @@
 <h1 align="center">Salut, je suis Sidy Lamine Sakho 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C853&center=true&vCenter=true&width=700&lines=Informaticien+de+gestion+appliqu%C3%A9e+aux+entreprises;D%C3%A9veloppement+web+%7C+PHP+%7C+SQL;Maintenance+informatique+et+r%C3%A9seaux;01010011+01101001+01100100+01111001" alt="Texte animé" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C853&center=true&vCenter=true&width=1000&lines=Informaticien+de+gestion+appliqu%C3%A9e+aux+entreprises;D%C3%A9veloppement+web+%7C+PHP+%7C+SQL;Maintenance+informatique+et+r%C3%A9seaux;01010011+01101001+01100100+01111001" alt="Texte animé" />
 </p>
 
 ---
